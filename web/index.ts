@@ -11,7 +11,7 @@
  *                             there) and the more of the room is heard with it
  *   how tall it stands        how loud (flat = OFF … +10 dB); the lit core up it is its meter
  *
- * Positions 1-3 start as the presenters, 4-16 the audience. The TAP mixes (apps/venues, /api/gathering) to
+ * Positions 1-3 start as the presenters, 4-16 the audience. The TAP mixes (Stage.WBSps.ca/rust/venues, /api/gathering) to
  * wbs-gathering-mix. The rack, the faces and the hand are the venue kit (src/modules/venue): this is the place.
  */
 
