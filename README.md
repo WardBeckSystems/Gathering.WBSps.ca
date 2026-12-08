@@ -11,7 +11,7 @@ front wall and in the back corners.
 
 Positions 1-3 are the presenters, 4-16 the audience. The rack is ten modules: the GATHERING eight wide (M456), the
 POSITION picked (M456B) and the MASTER (M477). `web/index.ts` is the place; the rack, faces, camera and hand are the
-XTM's venue kit (`src/modules/venue`). The Audio Tap mixes (`apps/venues`, `/api/gathering`) to `wbs-gathering-mix`,
+XTM's venue kit (`src/modules/venue`). The Audio Tap mixes ([Stage.WBSps.ca](https://github.com/WardBeckSystems/Stage.WBSps.ca) `rust/venues`, `/api/gathering`) to `wbs-gathering-mix`,
 with its own AES67 transmitter.
 
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
