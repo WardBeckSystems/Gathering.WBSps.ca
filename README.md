@@ -14,4 +14,6 @@ POSITION picked (M456B) and the MASTER (M477). `web/index.ts` is the place; the 
 XTM's venue kit (`src/modules/venue`). The Audio Tap mixes ([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`, `/api/gathering`) to `wbs-gathering-mix`,
 with its own AES67 transmitter.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
